@@ -5,3 +5,4 @@ Over the coming months, we plan to provide additional features to the Dromedary 
 * CloudFormation (w/ high-level DSL)/Elastic Beanstalk
 * CloudFormation/ECS/Docker
 * Lambda
+* CodeCommit integration
