@@ -1,4 +1,4 @@
-Over the coming months, we plan to provide additional features to the Dromedary demo. Some of these features are described below. 
+There's already a CloudFormation/Chef implementation. Over the coming months, we plan to provide additional features to the Dromedary demo. Some of these features are described below. 
 
 * CloudFormation/OpsWorks/Chef
 * [Ansible - or other]/CodeDeploy
