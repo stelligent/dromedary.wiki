@@ -6,3 +6,4 @@ There's already a CloudFormation/Chef implementation. Over the coming months, we
 * CloudFormation/ECS/Docker
 * Lambda
 * CodeCommit integration
+* Goldbase Integration
